@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://hamlaoui-ilias.vercel.app"><img src="https://img.shields.io/badge/portfolio-hamlaoui--ilias.vercel.app-7aa2f7?style=flat-square&labelColor=1f2335" alt="Portfolio"></a>
+  <a href="https://ilias-hamlaoui.com"><img src="https://img.shields.io/badge/portfolio-ilias--hamlaoui.com-7aa2f7?style=flat-square&labelColor=1f2335" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/ilias-hamlaoui-15932b3a4"><img src="https://img.shields.io/badge/linkedin-ilias--hamlaoui-bb9af7?style=flat-square&labelColor=1f2335" alt="LinkedIn"></a>
   <a href="mailto:im.hamlaoui@gmail.com"><img src="https://img.shields.io/badge/email-im.hamlaoui%40gmail.com-7dcfff?style=flat-square&labelColor=1f2335" alt="Email"></a>
 </p>
@@ -26,7 +26,7 @@ open to an alternance (work-study) from September 2027 · anywhere in France
 
 <p align="center">
   <a href="https://github.com/mhamlaoui/virus-compagnon"><img src="./assets/p-virus-v4.svg" width="49%" alt="virus-compagnon — C/GTK proof-of-concept"></a>
-  <a href="https://hamlaoui-ilias.vercel.app"><img src="./assets/p-site-v4.svg" width="49%" alt="portfolio — strict-CSP static site"></a>
+  <a href="https://ilias-hamlaoui.com"><img src="./assets/p-site-v4.svg" width="49%" alt="portfolio — strict-CSP static site"></a>
 </p>
 <p align="center">
   <a href="https://github.com/mhamlaoui/CyberSecurity360"><img src="./assets/p-cyber360-v4.svg" width="49%" alt="CyberSecurity360 — cyber-attack dashboard"></a>
@@ -34,7 +34,7 @@ open to an alternance (work-study) from September 2027 · anywhere in France
 </p>
 <p align="center">
   <a href="https://github.com/mhamlaoui/immersion"><img src="./assets/p-game-v4.svg" width="49%" alt="immersion — 2D platformer in Unity"></a>
-  <a href="https://hamlaoui-ilias.vercel.app"><img src="./assets/p-now-v4.svg" width="49%" alt="current focus — TLS 1.3, PKI, ML-KEM internals"></a>
+  <a href="https://ilias-hamlaoui.com"><img src="./assets/p-now-v4.svg" width="49%" alt="current focus — TLS 1.3, PKI, ML-KEM internals"></a>
 </p>
 
 <img src="./assets/h-tools-v4.svg" width="100%" alt="02 toolbox">
