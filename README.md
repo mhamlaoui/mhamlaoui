@@ -17,7 +17,11 @@ ilias@limoges:~ ❯ cat focus.txt
 applied cryptography · post-quantum (ML-KEM / FIPS 203) · application security
 
 ilias@limoges:~ ❯ cat status.json
-{ "seeking": "alternance (work-study)", "from": "2027-09", "where": "France · mobile" }
+{
+  "seeking": "alternance (work-study)",
+  "from":    "2027-09",
+  "where":   "France · mobile"
+}
 ```
 
 <img src="./assets/h-work-v3.svg" width="100%" alt="01 // selected_work">
