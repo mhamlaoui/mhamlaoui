@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="portfolio: Terminal-style site, zero third-party requests, strict CSP, validated contact API with tests.">
+<style>text{font-family:ui-monospace,'Cascadia Code','SF Mono',Consolas,'DejaVu Sans Mono',monospace}.s{font-family:-apple-system,'Segoe UI','Inter',Helvetica,Arial,sans-serif}.blink{animation:bl 1.1s steps(1) infinite}@keyframes bl{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1.5" y="1.5" width="597" height="357" rx="16" fill="#1f2335" stroke="#3b4261" stroke-width="1.5"/>
+<clipPath id="cc"><rect x="1.5" y="1.5" width="597" height="357" rx="16"/></clipPath><rect x="0" y="0" width="600" height="6" fill="#73daca" fill-opacity=".85" clip-path="url(#cc)"/>
+<text x="34" y="50" font-size="15" font-weight="700" letter-spacing="2" fill="#73daca">APPSEC · WEB</text>
+<rect x="446" y="30" width="120" height="28" rx="6" fill="none" stroke="#3b4261"/><text x="506" y="49" font-size="15" text-anchor="middle" fill="#a9b1d6">strict CSP</text>
+<text x="34" y="106" font-size="34" font-weight="700" fill="#c0caf5">portfolio</text>
+<text x="34" y="150" class="s" font-size="21" fill="#a9b1d6">Terminal-style site, zero third-party</text><text x="34" y="180" class="s" font-size="21" fill="#a9b1d6">requests, strict CSP, validated contact API</text><text x="34" y="210" class="s" font-size="21" fill="#a9b1d6">with tests.</text>
+<rect x="34" y="250" width="117" height="30" rx="6" fill="#7dcfff" fill-opacity=".10" stroke="#7dcfff" stroke-opacity=".35"/><text x="92" y="270.8" font-size="16" text-anchor="middle" fill="#7dcfff">JavaScript</text><rect x="159" y="250" width="59" height="30" rx="6" fill="#7dcfff" fill-opacity=".10" stroke="#7dcfff" stroke-opacity=".35"/><text x="188" y="270.8" font-size="16" text-anchor="middle" fill="#7dcfff">Node</text><rect x="226" y="250" width="78" height="30" rx="6" fill="#7dcfff" fill-opacity=".10" stroke="#7dcfff" stroke-opacity=".35"/><text x="265" y="270.8" font-size="16" text-anchor="middle" fill="#7dcfff">Vercel</text>
+<line x1="34" y1="302" x2="566" y2="302" stroke="#292e42" stroke-dasharray="5 5"/>
+<text x="34" y="334" font-size="18" fill="#c0caf5"><tspan fill="#e0af68">$</tspan> open hamlaoui-ilias.vercel.app<tspan class="blink" fill="#bb9af7"> ▋</tspan></text>
+</svg>
